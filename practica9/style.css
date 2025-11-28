@@ -1,0 +1,87 @@
+body{
+    background-color: #415a77;
+    font-family: Segoe UI;
+}
+.imagenes-contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+    margin: 20px;
+    background-color: #778da9;
+    border-radius: 15px;
+}
+.imagenes-contenedor img {
+    width: 26%;
+    margin: 20px;
+    opacity: 0.8;
+    transition: all 0.5s ease-in;
+}
+.imagenes-contenedor img:hover {
+    transform: scale(1.1);
+    opacity: 1;
+}
+.nav-menu{
+    background-color: #778da9;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 15px;;
+}
+.nav-text{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 20px;
+    margin: 20px;
+}
+.nav-text h1{
+    top: 0px;
+    font-size: 3rem;
+    margin-right: 75px;
+}
+.nav-text a{
+    text-decoration: none;
+    color: #e0e1dd;
+}
+.nav-menu svg{
+    position: relative;
+    left: 0px;
+}
+.nav-a{
+    font-size: 1.5rem;
+    border: 2px solid black;
+    border-radius: 4px;
+    color: black;
+    margin: 20px;
+    padding: 10px;
+    background-color: #0d1b2a;
+    transition: all 0.3s;
+}
+.nav-a:hover{
+    background-color: #415a77;
+    color: white;
+    transform: scale(1.1);
+}
+.formulario{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #778da9;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 15px;
+    font-size: 1.5rem;
+}
+.form-part{
+    margin: 10px;
+    padding: 10px;
+    border: solid 1px black;
+    display: flex;
+    flex-direction: column;
+}
+.form-part input[type=text]{
+    border: none;
+    margin-top: 15px;
+}
